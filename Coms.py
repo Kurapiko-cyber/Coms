@@ -298,7 +298,6 @@ class ShadowInterface:
             print(f"{RED}「ERROR」--> Credentials cannot be empty")
     
     def auto_file_processing(self):
-        self.clear_screen()
         directory = '/sdcard'
         if not os.path.exists(directory):
             directory = os.path.expanduser('~')
